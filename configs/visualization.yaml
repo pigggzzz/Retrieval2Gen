@@ -1,0 +1,3 @@
+dpi: 300
+fonts: ["Noto Sans CJK SC", "Source Han Sans SC", "SimHei", "Microsoft YaHei"]
+palette: ["#697483","#26547c","#388697","#087e8b","#763c80","#987023","#647c35","#b75537","#ac2345"]

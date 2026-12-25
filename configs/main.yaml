@@ -1,0 +1,33 @@
+seed: 20261225
+locale: us
+dataset_version: large
+pilot_queries: 50
+main_queries: 500
+candidate_n: 15
+retrieve_k: 10
+rerank_k: 7
+display_k: 5
+brand_head_fraction: 0.10
+product_token_cap: 128
+random_repeats: 100
+bm25: {k1: 1.5, b: 0.75}
+rrf_k: 60
+runtime:
+  device: cuda
+  cuda_visible_devices: 0
+  allow_cpu_fallback: false
+  inference:
+    dtype: auto
+    batch_size: 8
+    auto_batch_size: true
+    unload_model_after_stage: true
+    quantization: null
+tracking:
+  backend: wandb
+  project: Retrieval2Gen
+  entity: null
+  mode: online
+  log_interval: 10
+  log_system_metrics: true
+  upload_artifacts: false
+generation: {do_sample: false, num_beams: 1, rewrite_tokens: 96, rank_tokens: 128, recommend_tokens: 512, format_retries: 1}

@@ -1,0 +1,15 @@
+splade:
+  repo: naver/splade-cocondenser-ensembledistil
+  revision: 49cf4c7b0db5b870a401ddf5e2669993ef3699c7
+dense:
+  repo: Qwen/Qwen3-Embedding-0.6B
+  revision: 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3
+colbert:
+  repo: colbert-ir/colbertv2.0
+  revision: c1e84128e85ef755c096a95bdb06b47793b13acf
+reranker:
+  repo: Qwen/Qwen3-Reranker-0.6B
+  revision: e61197ed45024b0ed8a2d74b80b4d909f1255473
+generator:
+  repo: Qwen/Qwen3-4B-Instruct-2507
+  revision: cdbee75f17c01a7cc42f958dc650907174af0554

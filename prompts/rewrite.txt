@@ -1,0 +1,2 @@
+Rewrite the shopping query for product retrieval. Preserve the user's purchasing intent. Return only the rewritten query.
+Query: {query}
