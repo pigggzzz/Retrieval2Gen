@@ -58,7 +58,9 @@ Retrieval2Gen 是一个研究商品搜索与生成式推荐的 Python 项目。�
 
 ## 快速开始
 
-以下命令在仓库根目录执行。完整环境使用 Python 3.10、Linux 和单张 NVIDIA GPU。五个模型按阶段串行加载。模型版本见 [configs/models.yaml](configs/models.yaml)，采样、推理和监控参数见 [configs/main.yaml](configs/main.yaml)。
+**本次实验环境**为 Ubuntu 22.04.5 LTS（x86_64）、Python 3.10.22、PyTorch 2.8.0+cu128（CUDA 12.8）和 Transformers 4.55.4。实验使用单张 NVIDIA RTX 6000D（驱动 595.71.05），五个模型按阶段串行加载，均使用 BF16 推理，初始批大小为 8。
+
+以下命令在仓库根目录执行。完整依赖版本见 [requirements.lock](requirements.lock)。模型版本见 [configs/models.yaml](configs/models.yaml)，采样、推理和监控参数见 [configs/main.yaml](configs/main.yaml)。
 
 ### 1. 安装与测试
 
