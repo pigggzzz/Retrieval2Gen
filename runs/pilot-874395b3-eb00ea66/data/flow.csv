@@ -1,0 +1,16 @@
+step,queries,pairs,brands
+source,130652,2621288,
+us_large,97345,1818825,
+unique_query_split,97344,1818791,
+deduplicate,97344,1818791,
+remove_label_conflicts,97344,1818791,
+matched_nonconflicting,97344,1818791,211168.0
+nonempty_product_brand,96092,1735342,211168.0
+nonempty_product_title,96092,1735342,211168.0
+nonempty_query,96092,1735342,211168.0
+valid_label,96092,1735342,211168.0
+normalized_brand,96092,1735232,205187.0
+pilot,73950,1329484,179586.0
+unbranded,26246,476064,101377.0
+eligible,21246,410920,94674.0
+selected,50,750,532.0

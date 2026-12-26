@@ -1,0 +1,50 @@
+\begin{tabular}{p{.23\linewidth}p{.18\linewidth}rp{.40\linewidth}}
+\toprule
+file & grain & rows & fields \\
+\midrule
+data/aliases.csv & record & 2 & alias, brand \\
+data/ambiguous.csv & record & 52 & alias, kind \\
+data/brands.parquet & brand & 179586 & brand, coverage, threshold, head \\
+data/candidates.parquet & query\_id product\_id & 7500 & query\_id, query, product\_id, product\_locale, esci\_label, large\_version, split, product\_brand, brand, unseen, head, local\_id, initial\_position, text, text\_sha, tokens, original\_tokens, truncated \\
+data/context\_budget.csv & record & 2000 & query\_id, mode, retry, input\_tokens, output\_budget, limit \\
+data/evaluation\_key.parquet & query\_id local\_id & 7500 & query\_id, local\_id, product\_id, brand, head, unseen, esci\_label \\
+data/flow.csv & record & 15 & step, queries, pairs, brands \\
+data/inference\_view.parquet & query\_id local\_id & 7500 & query\_id, query, local\_id, text \\
+data/label\_conflicts.parquet & record & 0 & query\_id, query, product\_id, product\_locale, esci\_label, large\_version, split \\
+data/match\_check.csv & record & 100 & query\_id, query, split, original\_hits \\
+data/metadata\_conflicts.parquet & record & 0 & product\_id, product\_locale, product\_brand, product\_title, product\_bullet\_point, product\_description \\
+data/queries.parquet & query\_id & 500 & query\_id, query, split, original\_hits, rewrite, valid, error\_code, rewrite\_hits \\
+data/queries\_initial.parquet & query\_id & 500 & query\_id, query, split, original\_hits \\
+data/query\_conflicts.parquet & record & 34 & query\_id, query, product\_id, product\_locale, esci\_label, large\_version, split \\
+data/unmatched.parquet & record & 0 & query\_id, product\_id \\
+raw/failures.csv & record & 615 & request\_key, model, attempt, error, recovered \\
+raw/requests.jsonl & result.request\_key & 6207 & model, mode, signature, request, result, attempts, links, elapsed, input\_tokens, output\_tokens, cache\_hit, peak\_bytes \\
+results/baselines.parquet & record & 50500 & query\_id, group, w, r, gen\_on, repeat, stage, inputs, outputs, ranking, scores, valid, error, request\_keys \\
+results/brand\_examples.parquet & record & 0 & query\_id, original, rewrite, brand \\
+results/brand\_exposure.parquet & group repeat brand & 549820 & brand, group, repeat, initial, exposure, share, n \\
+results/brand\_injection.parquet & record & 1 & status, queries, valid, invalid, introduced, bir, raw, confirmed, rejected, pending, unchecked\_misses, pairs, head\_pairs, head\_share, available, absent, paired, s1\_count, s2\_count, s1, s2, difference \\
+results/contrasts.parquet & record & 3 & pair, n, ndcg5, p5, hhi, gini, excess\_pp \\
+results/econ\_panel.csv & query\_id group\_id & 4000 & query\_id, qid\_num, group\_id, w, r, g, wr, wg, rg, wrg, n\_init, head\_init, head\_top5, head\_share, excess\_pp, ndcg5, p5, n\_exact\_init, n\_brands\_init, valid, common\_s, error\_code \\
+results/econ\_panel.parquet & query\_id group\_id & 4000 & query\_id, qid\_num, group\_id, w, r, g, wr, wg, rg, wrg, n\_init, head\_init, head\_top5, head\_share, excess\_pp, ndcg5, p5, n\_exact\_init, n\_brands\_init, valid, common\_s, error\_code \\
+results/exclusion.parquet & record & 4 & experiment, kept, n, head\_share, exact\_share \\
+results/factor.parquet & record & 8 & group, n, hhi, gini, ndcg5, p5, excess\_pp, head\_share, initial\_share, w, r, gen\_on \\
+results/failures.parquet & record & 17 & group, attempted, total, first\_failed, retry\_success, final\_failed, upstream\_failed, failure\_rate, common\_n, common\_loss \\
+results/g0\_items.parquet & query\_id group repeat product\_id & 750000 & query\_id, group, repeat, product\_id, local\_id, initial\_position, exit\_stage, score\_3, rank\_3, position\_3, kept\_3, final\_rank \\
+results/g0\_query\_repeats.parquet & query\_id repeat & 50000 & query\_id, group, repeat, n\_init, head\_init, initial\_share, n\_exact\_init, n\_brands\_init, overlap\_g8\_g1, valid, common\_g, common\_s, error\_code, first\_failure, retry\_success, ndcg5, p5, head\_top5, head\_share, excess\_pp \\
+results/g0\_repeats.parquet & repeat & 100 & repeat, hhi, gini, ndcg5, p5, excess\_pp, head\_share, initial\_share \\
+results/items.parquet & query\_id group product\_id & 120000 & query\_id, group, repeat, product\_id, local\_id, initial\_position, exit\_stage, score\_3, rank\_3, position\_3, kept\_3, final\_rank, score\_1, rank\_1, position\_1, kept\_1, score\_2, rank\_2, position\_2, kept\_2 \\
+results/main.parquet & record & 9 & group, n, method, hhi, gini, ndcg5, p5, excess\_pp, head\_share, initial\_share \\
+results/module\_means.parquet & record & 3 & module, n, ndcg5, p5, hhi, gini, excess\_pp \\
+results/module\_pairs.parquet & record & 12 & module, pair, n, ndcg5, p5, hhi, gini, excess\_pp \\
+results/qid\_map.csv & query\_id & 500 & query\_id, qid\_num \\
+results/query\_metrics.parquet & query\_id group & 8500 & query\_id, group, repeat, n\_init, head\_init, initial\_share, n\_exact\_init, n\_brands\_init, overlap\_g8\_g1, valid, common\_g, common\_s, first\_failure, retry\_success, ndcg5, p5, head\_top5, head\_share, excess\_pp, error\_code \\
+results/retention.parquet & record & 4 & stage, h0, l0, h1, l1, p\_h, p\_l, rr, log\_rr, na\_reason, n \\
+results/sample.parquet & record & 1 & eligible, selected, pairs, brands, initial\_share, exact\_share, unseen\_share, valid\_rate, denominator, q1, q2 \\
+results/scorers.parquet & record & 53000 & query\_id, group, w, r, gen\_on, repeat, stage, inputs, outputs, ranking, scores, valid, error, request\_keys \\
+results/stages.parquet & query\_id group repeat stage & 66000 & query\_id, group, w, r, gen\_on, repeat, stage, inputs, outputs, ranking, scores, valid, error, request\_keys \\
+reviews/blind.csv & record & 790 & query\_id, original, rewrite, brand, fragment \\
+reviews/brand\_hits.csv & record & 711 & query\_id, original, rewrite, brand, fragment, head, available, s1\_ids, s2\_ids, decision, s1, s2 \\
+reviews/decisions.csv & record & 790 & query\_id, brand, decision, corrected\_brand, note \\
+reviews/miss\_check.csv & record & 50 & query\_id, original, rewrite, brand, fragment \\
+\bottomrule
+\end{tabular}

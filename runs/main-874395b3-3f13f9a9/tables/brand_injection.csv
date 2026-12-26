@@ -1,0 +1,2 @@
+status,queries,valid,invalid,introduced,bir,raw,confirmed,rejected,pending,unchecked_misses,pairs,head_pairs,head_share,available,absent,paired,s1_count,s2_count,s1,s2,difference
+provisional,500,500,0,421,0.842,711,0,0,711,79,711,207,0.2911392405063291,3,708,3,3,3,1.0,1.0,0.0

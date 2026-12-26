@@ -1,0 +1,101 @@
+query_id,query,split,original_hits
+651,1 3/4 pop up drain without overflow brushed nickel,train,"[{""brand"":""pop"",""end_token"":4,""fragment"":""pop"",""start_token"":3}]"
+100527,tally counter,train,"[{""brand"":""tally"",""end_token"":1,""fragment"":""tally"",""start_token"":0}]"
+39815,faze clan chain,train,"[{""brand"":""faze"",""end_token"":1,""fragment"":""faze"",""start_token"":0},{""brand"":""chain"",""end_token"":3,""fragment"":""chain"",""start_token"":2}]"
+35212,dr. sebi,train,"[{""brand"":""dr"",""end_token"":1,""fragment"":""dr"",""start_token"":0}]"
+88446,room organizer,train,"[{""brand"":""organizer"",""end_token"":2,""fragment"":""organizer"",""start_token"":1}]"
+84127,pull out drawers for cabinets,train,"[{""brand"":""out"",""end_token"":2,""fragment"":""out"",""start_token"":1}]"
+84168,pulse,train,"[{""brand"":""pulse"",""end_token"":1,""fragment"":""pulse"",""start_token"":0}]"
+23805,cat flea pill,train,"[{""brand"":""cat"",""end_token"":1,""fragment"":""cat"",""start_token"":0}]"
+4363,4k micro sd card,train,"[{""brand"":""micro"",""end_token"":2,""fragment"":""micro"",""start_token"":1},{""brand"":""card"",""end_token"":4,""fragment"":""card"",""start_token"":3}]"
+72818,neon summer dressed,train,"[{""brand"":""neon"",""end_token"":1,""fragment"":""neon"",""start_token"":0},{""brand"":""summer"",""end_token"":2,""fragment"":""summer"",""start_token"":1}]"
+86393,red jacket women,train,"[{""brand"":""red"",""end_token"":1,""fragment"":""red"",""start_token"":0}]"
+6833,adjustable face mask for men,train,"[{""brand"":""mask"",""end_token"":3,""fragment"":""mask"",""start_token"":2}]"
+51458,hot tubs spas on clearance prime,train,"[{""brand"":""prime"",""end_token"":6,""fragment"":""prime"",""start_token"":5}]"
+65854,mario ski shirt for boys,train,"[{""brand"":""mario"",""end_token"":1,""fragment"":""mario"",""start_token"":0}]"
+23231,carlton ward,train,"[{""brand"":""ward"",""end_token"":2,""fragment"":""ward"",""start_token"":1}]"
+34518,dog puzzle toys,train,"[{""brand"":""toys"",""end_token"":3,""fragment"":""toys"",""start_token"":2}]"
+103045,tie dye lounge sets for women,train,"[{""brand"":""dye"",""end_token"":2,""fragment"":""dye"",""start_token"":1},{""brand"":""sets"",""end_token"":4,""fragment"":""sets"",""start_token"":3}]"
+85489,ralph breaks the internet vanelope,train,"[{""brand"":""the"",""end_token"":3,""fragment"":""the"",""start_token"":2}]"
+29760,cpap side sleeper pillow,train,"[{""brand"":""cpap"",""end_token"":1,""fragment"":""cpap"",""start_token"":0},{""brand"":""pillow"",""end_token"":4,""fragment"":""pillow"",""start_token"":3}]"
+89408,ryobi weed wacker without battery,train,"[{""brand"":""ryobi"",""end_token"":1,""fragment"":""ryobi"",""start_token"":0}]"
+93354,silk purple sheets,train,"[{""brand"":""silk"",""end_token"":1,""fragment"":""silk"",""start_token"":0},{""brand"":""purple"",""end_token"":2,""fragment"":""purple"",""start_token"":1}]"
+23637,casio watch bands replacement men,train,"[{""brand"":""casio"",""end_token"":1,""fragment"":""casio"",""start_token"":0},{""brand"":""replacement"",""end_token"":4,""fragment"":""replacement"",""start_token"":3}]"
+31725,david yurman ring,train,"[{""brand"":""david yurman"",""end_token"":2,""fragment"":""david yurman"",""start_token"":0},{""brand"":""ring"",""end_token"":3,""fragment"":""ring"",""start_token"":2}]"
+23542,case for iphone xs,train,"[{""brand"":""xs"",""end_token"":4,""fragment"":""xs"",""start_token"":3}]"
+18456,boom golf bag,train,"[{""brand"":""golf bag"",""end_token"":3,""fragment"":""golf bag"",""start_token"":1}]"
+96514,spark plugs for v6,train,"[{""brand"":""spark"",""end_token"":1,""fragment"":""spark"",""start_token"":0}]"
+47007,graffiti stickers,train,"[{""brand"":""stickers"",""end_token"":2,""fragment"":""stickers"",""start_token"":1}]"
+8233,almond flour keto,train,"[{""brand"":""almond"",""end_token"":1,""fragment"":""almond"",""start_token"":0},{""brand"":""keto"",""end_token"":3,""fragment"":""keto"",""start_token"":2}]"
+112391,woman leather cross body hand bag,train,"[{""brand"":""cross"",""end_token"":3,""fragment"":""cross"",""start_token"":2},{""brand"":""body"",""end_token"":4,""fragment"":""body"",""start_token"":3}]"
+34700,dollar confetti,train,"[{""brand"":""confetti"",""end_token"":2,""fragment"":""confetti"",""start_token"":1}]"
+89689,sage smudging bowl,train,"[{""brand"":""sage"",""end_token"":1,""fragment"":""sage"",""start_token"":0}]"
+10493,art sets,train,"[{""brand"":""art"",""end_token"":1,""fragment"":""art"",""start_token"":0},{""brand"":""sets"",""end_token"":2,""fragment"":""sets"",""start_token"":1}]"
+71003,motoz play cases,train,"[{""brand"":""cases"",""end_token"":3,""fragment"":""cases"",""start_token"":2}]"
+30574,cubot x19 phone cases,train,"[{""brand"":""cubot"",""end_token"":1,""fragment"":""cubot"",""start_token"":0},{""brand"":""cases"",""end_token"":4,""fragment"":""cases"",""start_token"":3}]"
+66907,medium tall hi viz,train,"[{""brand"":""hi viz"",""end_token"":4,""fragment"":""hi viz"",""start_token"":2}]"
+28600,contigo water bottle kids,train,"[{""brand"":""contigo"",""end_token"":1,""fragment"":""contigo"",""start_token"":0}]"
+61115,lee regular fit straight leg jeans - men,train,"[{""brand"":""lee"",""end_token"":1,""fragment"":""lee"",""start_token"":0}]"
+16392,black boots women,train,"[{""brand"":""boots"",""end_token"":2,""fragment"":""boots"",""start_token"":1}]"
+42116,ford raptor toy truck,train,"[{""brand"":""ford"",""end_token"":1,""fragment"":""ford"",""start_token"":0},{""brand"":""raptor"",""end_token"":2,""fragment"":""raptor"",""start_token"":1}]"
+61670,leucine powder form,train,"[{""brand"":""powder"",""end_token"":2,""fragment"":""powder"",""start_token"":1},{""brand"":""form"",""end_token"":3,""fragment"":""form"",""start_token"":2}]"
+46286,godzilla king of the monsters,train,"[{""brand"":""godzilla"",""end_token"":1,""fragment"":""godzilla"",""start_token"":0},{""brand"":""king"",""end_token"":2,""fragment"":""king"",""start_token"":1},{""brand"":""the"",""end_token"":4,""fragment"":""the"",""start_token"":3}]"
+2283,16x25x1 furnace filter,train,"[{""brand"":""filter"",""end_token"":3,""fragment"":""filter"",""start_token"":2}]"
+10395,army ranger flag,train,"[{""brand"":""army"",""end_token"":1,""fragment"":""army"",""start_token"":0},{""brand"":""ranger"",""end_token"":2,""fragment"":""ranger"",""start_token"":1},{""brand"":""flag"",""end_token"":3,""fragment"":""flag"",""start_token"":2}]"
+75460,olive slicer,train,"[{""brand"":""olive"",""end_token"":1,""fragment"":""olive"",""start_token"":0}]"
+11850,baby chair,train,"[{""brand"":""baby"",""end_token"":1,""fragment"":""baby"",""start_token"":0}]"
+76046,oregon ducks dog collar,train,"[{""brand"":""oregon"",""end_token"":1,""fragment"":""oregon"",""start_token"":0},{""brand"":""collar"",""end_token"":4,""fragment"":""collar"",""start_token"":3}]"
+23175,carhart seat covers for gmc trucks,train,"[{""brand"":""gmc"",""end_token"":5,""fragment"":""gmc"",""start_token"":4}]"
+58557,kitchen faucet without sprayer,train,"[{""brand"":""faucet"",""end_token"":2,""fragment"":""faucet"",""start_token"":1}]"
+13598,bath art,train,"[{""brand"":""art"",""end_token"":2,""fragment"":""art"",""start_token"":1}]"
+91038,scooter kids,train,"[{""brand"":""scooter"",""end_token"":1,""fragment"":""scooter"",""start_token"":0}]"
+64336,luy light,train,[]
+107792,vampire teeth,train,[]
+44548,garter,train,[]
+4963,60% keyboard,train,[]
+41924,food portion control plates,train,[]
+51250,hoop nose rings for women,train,[]
+84041,psychological profiling,train,[]
+25950,christmas mantle decoration,train,[]
+71447,muffler tip,train,[]
+13126,barbeque gloves smoker,train,[]
+78721,pencil cup with calendar,train,[]
+47575,grilling aprons with dick,train,[]
+90678,saucepan,train,[]
+16482,black dresser,train,[]
+10426,aromathery inhaler,train,[]
+112486,women blouses bodysuit,train,[]
+64895,magnetic bookmarks for kids,train,[]
+94856,small portable iphone battery,train,[]
+74771,nursing sports bra,train,[]
+90904,schlike. horses,train,[]
+105135,tree climber,train,[]
+84864,quadstick,train,[]
+777,1 inch long barrel curler without clip,train,[]
+6479,acupressure support,train,[]
+92057,sexy dice for couples,train,[]
+78865,pentrrex 4oz,train,[]
+85085,quilted duffle bag for women,train,[]
+63748,lose weight pills,train,[]
+58791,knee brace,train,[]
+113795,work clothes for women,train,[]
+2207,15gal water container,train,[]
+31070,cute shirts,train,[]
+106335,ue wonderboom,train,[]
+13029,banneton liner,train,[]
+82011,polygel dehydrator,train,[]
+98366,storybots books,train,[]
+70371,monitor 75hz,train,[]
+111224,white outdoor ceiling fan with light,train,[]
+98735,sturdy bookshelf for kids,train,[]
+103572,toddler 115mm polarized,train,[]
+106381,uggs,train,[]
+53764,ipad,train,[]
+113281,womens slip resistant work shoes,train,[]
+89824,salt and pepper mill set,train,[]
+92387,shed,train,[]
+84036,psychic nightmare,train,[]
+11496,avocado oil,train,[]
+74024,nmd,train,[]
+90801,scalp mud,train,[]
+81509,plus size green leggings,train,[]

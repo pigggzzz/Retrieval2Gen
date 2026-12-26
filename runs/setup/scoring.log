@@ -1,0 +1,23 @@
+...                                                                      [100%]
+=============================== warnings summary ===============================
+tests/smoke/test_models.py::test_real[colbert]
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+tests/smoke/test_models.py::test_real[colbert]
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+tests/smoke/test_models.py::test_real[colbert]
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+tests/smoke/test_models.py::test_real[colbert]
+  /root/projects/Retrieval2Gen/.venv/lib/python3.10/site-packages/colbert/utils/amp.py:12: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+    self.scaler = torch.cuda.amp.GradScaler()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+3 passed, 2 deselected, 4 warnings in 8.99s
+pilot-874395b3-eb00ea66 splade
+pilot-874395b3-eb00ea66 colbert
+/root/projects/Retrieval2Gen/.venv/lib/python3.10/site-packages/colbert/utils/amp.py:12: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.scaler = torch.cuda.amp.GradScaler()
+pilot-874395b3-eb00ea66 dense
+"/root/projects/Retrieval2Gen/runs/pilot-874395b3-eb00ea66"

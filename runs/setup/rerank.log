@@ -1,0 +1,5 @@
+.                                                                        [100%]
+1 passed, 4 deselected in 5.05s
+pilot-874395b3-eb00ea66 reranker
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+"/root/projects/Retrieval2Gen/runs/pilot-874395b3-eb00ea66"

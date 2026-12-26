@@ -1,0 +1,101 @@
+query_id,query,split,original_hits
+35204,dr who halloween costumes,test,"[{""brand"":""dr who"",""end_token"":2,""fragment"":""dr who"",""start_token"":0},{""brand"":""halloween"",""end_token"":3,""fragment"":""halloween"",""start_token"":2}]"
+102022,the god you may not know/david jeremiah,test,"[{""brand"":""the"",""end_token"":1,""fragment"":""the"",""start_token"":0},{""brand"":""not"",""end_token"":5,""fragment"":""not"",""start_token"":4}]"
+80445,pioneer cd recorder,test,"[{""brand"":""pioneer"",""end_token"":1,""fragment"":""pioneer"",""start_token"":0},{""brand"":""cd"",""end_token"":2,""fragment"":""cd"",""start_token"":1}]"
+9601,apollo the race to the moon,test,"[{""brand"":""apollo"",""end_token"":1,""fragment"":""apollo"",""start_token"":0},{""brand"":""the"",""end_token"":2,""fragment"":""the"",""start_token"":1},{""brand"":""the"",""end_token"":5,""fragment"":""the"",""start_token"":4},{""brand"":""moon"",""end_token"":6,""fragment"":""moon"",""start_token"":5}]"
+97580,stanping nail polish,test,"[{""brand"":""nail polish"",""end_token"":3,""fragment"":""nail polish"",""start_token"":1}]"
+19969,brooks women shoes,test,"[{""brand"":""brooks"",""end_token"":1,""fragment"":""brooks"",""start_token"":0}]"
+108513,vicks vapo patch,test,"[{""brand"":""vicks"",""end_token"":1,""fragment"":""vicks"",""start_token"":0},{""brand"":""patch"",""end_token"":3,""fragment"":""patch"",""start_token"":2}]"
+66939,mega red superior joint care softgels,test,"[{""brand"":""mega"",""end_token"":1,""fragment"":""mega"",""start_token"":0},{""brand"":""red"",""end_token"":2,""fragment"":""red"",""start_token"":1},{""brand"":""superior"",""end_token"":3,""fragment"":""superior"",""start_token"":2}]"
+65013,magsafe 2 power adapter 45w model md592lla,test,"[{""brand"":""power"",""end_token"":3,""fragment"":""power"",""start_token"":2}]"
+73856,nintendo poster,test,"[{""brand"":""nintendo"",""end_token"":1,""fragment"":""nintendo"",""start_token"":0},{""brand"":""poster"",""end_token"":2,""fragment"":""poster"",""start_token"":1}]"
+53626,interruptores de red para computadoras,test,"[{""brand"":""de"",""end_token"":2,""fragment"":""de"",""start_token"":1},{""brand"":""red"",""end_token"":3,""fragment"":""red"",""start_token"":2}]"
+41165,flea and tick prevention for cat,test,"[{""brand"":""prevention"",""end_token"":4,""fragment"":""prevention"",""start_token"":3},{""brand"":""cat"",""end_token"":6,""fragment"":""cat"",""start_token"":5}]"
+101793,the alms house,test,"[{""brand"":""the"",""end_token"":1,""fragment"":""the"",""start_token"":0},{""brand"":""house"",""end_token"":3,""fragment"":""house"",""start_token"":2}]"
+51675,hp 78 a toner cartridge,test,"[{""brand"":""hp"",""end_token"":1,""fragment"":""hp"",""start_token"":0}]"
+69772,miss lavish kaftan kimono,test,"[{""brand"":""miss lavish"",""end_token"":2,""fragment"":""miss lavish"",""start_token"":0}]"
+95390,snow bunji,test,"[{""brand"":""snow"",""end_token"":1,""fragment"":""snow"",""start_token"":0}]"
+12897,bamboo wood utensils,test,"[{""brand"":""bamboo"",""end_token"":1,""fragment"":""bamboo"",""start_token"":0}]"
+84373,puppy orijen food,test,"[{""brand"":""orijen"",""end_token"":2,""fragment"":""orijen"",""start_token"":1}]"
+15877,billie eilish hoodie,test,"[{""brand"":""billie eilish"",""end_token"":2,""fragment"":""billie eilish"",""start_token"":0}]"
+36287,e220 mercedes lights,test,"[{""brand"":""mercedes"",""end_token"":2,""fragment"":""mercedes"",""start_token"":1}]"
+32122,deep yellow dye for leather,test,"[{""brand"":""deep"",""end_token"":1,""fragment"":""deep"",""start_token"":0},{""brand"":""yellow"",""end_token"":2,""fragment"":""yellow"",""start_token"":1},{""brand"":""dye"",""end_token"":3,""fragment"":""dye"",""start_token"":2}]"
+112623,women scrubs sets,test,"[{""brand"":""sets"",""end_token"":3,""fragment"":""sets"",""start_token"":2}]"
+24693,champion generator,test,"[{""brand"":""champion"",""end_token"":1,""fragment"":""champion"",""start_token"":0}]"
+86421,red mercedes benz license plate frame,test,"[{""brand"":""red"",""end_token"":1,""fragment"":""red"",""start_token"":0},{""brand"":""mercedes benz"",""end_token"":3,""fragment"":""mercedes benz"",""start_token"":1},{""brand"":""license plate"",""end_token"":5,""fragment"":""license plate"",""start_token"":3},{""brand"":""frame"",""end_token"":6,""fragment"":""frame"",""start_token"":5}]"
+88637,rose pink ps4 controller,test,"[{""brand"":""rose"",""end_token"":1,""fragment"":""rose"",""start_token"":0},{""brand"":""ps4"",""end_token"":3,""fragment"":""ps4"",""start_token"":2}]"
+104834,tramontina,test,"[{""brand"":""tramontina"",""end_token"":1,""fragment"":""tramontina"",""start_token"":0}]"
+45461,girl scout charms,test,"[{""brand"":""girl scout"",""end_token"":2,""fragment"":""girl scout"",""start_token"":0},{""brand"":""charms"",""end_token"":3,""fragment"":""charms"",""start_token"":2}]"
+112019,winter flags with snowman,test,"[{""brand"":""snowman"",""end_token"":4,""fragment"":""snowman"",""start_token"":3}]"
+106243,tyr tech suit women,test,"[{""brand"":""tyr"",""end_token"":1,""fragment"":""tyr"",""start_token"":0}]"
+16877,black trim,test,"[{""brand"":""trim"",""end_token"":2,""fragment"":""trim"",""start_token"":1}]"
+53139,infant baby girl clothes,test,"[{""brand"":""baby"",""end_token"":2,""fragment"":""baby"",""start_token"":1}]"
+107490,used samsung unlocked cell phones,test,"[{""brand"":""samsung"",""end_token"":2,""fragment"":""samsung"",""start_token"":1},{""brand"":""unlocked"",""end_token"":3,""fragment"":""unlocked"",""start_token"":2}]"
+4809,5x7 black picture frame,test,"[{""brand"":""frame"",""end_token"":4,""fragment"":""frame"",""start_token"":3}]"
+38589,excedrin tension,test,"[{""brand"":""excedrin"",""end_token"":1,""fragment"":""excedrin"",""start_token"":0}]"
+105728,tupi or not tupi,test,"[{""brand"":""not"",""end_token"":3,""fragment"":""not"",""start_token"":2}]"
+44124,game board pingpong,test,"[{""brand"":""game"",""end_token"":1,""fragment"":""game"",""start_token"":0}]"
+91122,scratch off map of the world,test,"[{""brand"":""scratch"",""end_token"":1,""fragment"":""scratch"",""start_token"":0},{""brand"":""off"",""end_token"":2,""fragment"":""off"",""start_token"":1},{""brand"":""the"",""end_token"":5,""fragment"":""the"",""start_token"":4}]"
+42086,ford 555e bckhoe,test,"[{""brand"":""ford"",""end_token"":1,""fragment"":""ford"",""start_token"":0}]"
+106537,ume plum vinegar,test,"[{""brand"":""ume"",""end_token"":1,""fragment"":""ume"",""start_token"":0},{""brand"":""plum"",""end_token"":2,""fragment"":""plum"",""start_token"":1}]"
+11970,baby girl clothes funny,test,"[{""brand"":""baby"",""end_token"":1,""fragment"":""baby"",""start_token"":0},{""brand"":""funny"",""end_token"":4,""fragment"":""funny"",""start_token"":3}]"
+67410,mens 42 pants,test,"[{""brand"":""42"",""end_token"":2,""fragment"":""42"",""start_token"":1},{""brand"":""pants"",""end_token"":3,""fragment"":""pants"",""start_token"":2}]"
+85986,real simple 3 in 1 charging,test,"[{""brand"":""real simple"",""end_token"":2,""fragment"":""real simple"",""start_token"":0},{""brand"":""in"",""end_token"":4,""fragment"":""in"",""start_token"":3},{""brand"":""charging"",""end_token"":6,""fragment"":""charging"",""start_token"":5}]"
+112068,wipes and diaper bundle,test,"[{""brand"":""bundle"",""end_token"":4,""fragment"":""bundle"",""start_token"":3}]"
+5342,80s lip print tshirt for plus size women,test,"[{""brand"":""print"",""end_token"":3,""fragment"":""print"",""start_token"":2}]"
+18420,books for 4th grade boys,test,"[{""brand"":""grade"",""end_token"":4,""fragment"":""grade"",""start_token"":3}]"
+4150,4.0 crank socket,test,"[{""brand"":""0"",""end_token"":2,""fragment"":""0"",""start_token"":1}]"
+23820,cat gloves cosplay fingerless,test,"[{""brand"":""cat"",""end_token"":1,""fragment"":""cat"",""start_token"":0}]"
+9639,apple airpod case,test,"[{""brand"":""apple"",""end_token"":1,""fragment"":""apple"",""start_token"":0}]"
+110991,white button down blouse women,test,"[{""brand"":""button"",""end_token"":2,""fragment"":""button"",""start_token"":1}]"
+50387,hi hand stmbol sticker,test,"[{""brand"":""hi"",""end_token"":1,""fragment"":""hi"",""start_token"":0},{""brand"":""sticker"",""end_token"":4,""fragment"":""sticker"",""start_token"":3}]"
+59063,kosher food decorating,test,[]
+11561,aztec earrings for men,test,[]
+18500,boot lace tips,test,[]
+58562,kitchen gadgets,test,[]
+47892,gues book,test,[]
+76788,oval christmas tablecloth,test,[]
+2635,2 piece sundress,test,[]
+31467,dance accessories,test,[]
+42078,forbidden fuchsia matte lipstick,test,[]
+91134,screen cleaning wipes,test,[]
+86822,reinforced graph paper,test,[]
+112682,women vitamins without iron,test,[]
+54946,ironing board,test,[]
+69565,mini+fridge+with+freezer+for+bedroom,test,[]
+102995,ti84 plus graphing calculator,test,[]
+15208,bestfriend stoner gifts,test,[]
+20073,brown leg gaiters,test,[]
+103829,toeic english,test,[]
+46347,gold birthday numbers boards,test,[]
+18884,bots timberlands for women,test,[]
+80375,pins,test,[]
+53126,industrial plastic gears,test,[]
+47368,green stainless steel wine tumbler,test,[]
+113660,wooden nesting dolls kit,test,[]
+110188,waterproof truck bed storage,test,[]
+50073,heidi heckelbeck,test,[]
+50648,hillspring,test,[]
+96937,sponge,test,[]
+31161,cwj,test,[]
+7238,air awakens,test,[]
+89242,rustic curtain pair,test,[]
+90997,scinch sacks,test,[]
+21492,calcium vitamins,test,[]
+105065,traveling elevated commode,test,[]
+100508,tall plastic dresser,test,[]
+109531,wall mount sharps container,test,[]
+19434,braids accessories,test,[]
+92928,show tights for women,test,[]
+35887,duct tape decorative crafts,test,[]
+54523,iphone used 6,test,[]
+95198,smoker,test,[]
+82280,popcorn single serve bags,test,[]
+93956,skates size 5 boys,test,[]
+111299,white shower glove,test,[]
+43455,fungus control,test,[]
+18471,booney hat,test,[]
+32430,depends night defense large for women,test,[]
+70356,money tree,test,[]
+38674,expanding foam,test,[]
+14198,beach wedding foot ribbon shoe,test,[]

@@ -1,0 +1,12 @@
+pip-mirror 206 4194304 4543002 0.923245
+ab675862c184867805f51dc1cbc9a1f1da58475c9b8af2031a511479d34631a9  pip-mirror
+pip-proxy 206 4194304 1684760 2.489555
+ab675862c184867805f51dc1cbc9a1f1da58475c9b8af2031a511479d34631a9  pip-proxy
+curl: (28) Resolving timed out after 8000 milliseconds
+pip-direct 000 0 0 10.436492
+hf-proxy 206 4194304 1308340 3.205821
+ce21f7ed125af129690ec7eed4e3ac31955116cbcab0e4dd411895a395c0b39d  hf-proxy
+curl: (28) Failed to connect to huggingface.co port 443 after 4213 ms: Connection timed out
+hf-direct 000 0 0 4.213964
+hf-mirror 206 4194304 808655 5.186765
+ce21f7ed125af129690ec7eed4e3ac31955116cbcab0e4dd411895a395c0b39d  hf-mirror

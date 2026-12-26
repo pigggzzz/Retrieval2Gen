@@ -1,0 +1,4 @@
+pilot-874395b3-eb00ea66 freeze
+{'product_locale': {'us': 1818825, 'jp': 446053, 'es': 356410}, 'large_version': {'1': 2621288}, 'esci_label': {'E': 1708158, 'S': 574313, 'I': 263165, 'C': 75652}, 'split': {'train': 1983272, 'test': 638016}, 'cross_split_texts': 1, 'us_large': {'train': 1393060, 'test': 425731}}
+pilot-874395b3-eb00ea66 bm25
+"/root/projects/Retrieval2Gen/runs/pilot-874395b3-eb00ea66"
